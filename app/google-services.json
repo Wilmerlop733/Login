@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "416478777505",
+    "project_id": "login-d3606",
+    "storage_bucket": "login-d3606.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:416478777505:android:6b495e6b12c30be87960e0",
+        "android_client_info": {
+          "package_name": "com.example.fblogin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "416478777505-mvnqijg9ek9l4udf4gdq32btjaqjla7t.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBlBqSLW7s_y5JlkeDnSAcyjDoDrZZ-wYI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "416478777505-mvnqijg9ek9l4udf4gdq32btjaqjla7t.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
